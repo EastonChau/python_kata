@@ -7,5 +7,6 @@ This repository stores my Python exercises, mini-projects, and problem-solving s
 ```text
 .
 ├── 30-Days-Of-Python/   # Daily exercises and solutions from the 30 Days of Python challenge
+└── c/            # C solutions
 └── codewars/            # Python solutions for Codewars kata challenges
 ```
